@@ -1,7 +1,7 @@
 # Sonar Poller image for Broadband Communications North (BCN)
 
 # PIE (PHP Installer for Extensions), pinned so Dependabot can track updates
-FROM ghcr.io/php/pie:1.5.5-bin@sha256:3fca03c16df842d02b654dc382db3756058d9c128064f57cace14f8728779ce9 AS pie
+FROM ghcr.io/php/pie:1.6.1-bin@sha256:2ca18ec63249ff2d8b9936afeea88ab2e9225041980c16b7ad99ce0fccb014a6 AS pie
 # Ubuntu Noble (Latest tag)
 FROM ubuntu:noble@sha256:fe81560990fae86dc4743202b2cb4d3df98d0bcf949173cecef15ce1127ef852
 
